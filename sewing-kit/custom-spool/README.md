@@ -1,10 +1,10 @@
-# Custom spool (beta)
+# Custom spool v1.0
 
 ![The custom spool, seen from the side and from above](images/custom-spool.png)
 
 `custom-spool-v.1.0` is a 3D printable thread spool with a small bobbin built into its base. It lets a small tabletop bobbin winder fill a large spool without the spool wobbling.
 
-> **Beta:** we have printed the spool in PLA+. It fits our winder well and spins as expected. How well the small thread hole grips is not confirmed yet. The design may still change, and winders differ, so print one and try it before making more.
+**Tested:** we have printed the spool in PLA+. It fits our winder well and spins as expected. Winders differ, so print one and try it before making more. How well the small thread hole grips is not confirmed yet.
 
 ## The problem
 
