@@ -70,22 +70,6 @@ These are the settings saved in `custom-spool-v.1.0.3mf`.
 | `custom-spool-v.1.0.3mf` | Printing in Bambu Studio, with the settings above and five spools on the plate |
 | `custom-spool-v.1.0.step` | Changing the design in FreeCAD, Fusion, Onshape, SolidWorks or other CAD programs |
 
-## Other parts (beta)
-
-![The other parts: bobbin with long pin, large bobbin, small bobbin, clamp and holder pin](images/other-parts.png)
-
-These came from the same project and are in [`other-parts`](other-parts). None of these versions has a confirmed test print yet.
-
-| Folder | What it is | Suggested print settings |
-|---|---|---|
-| `bobbin-long-pin` | Another fix for the wobble: a small bobbin with a long pin that holds an ordinary large spool. An earlier version in PETG gripped a spool well, but the neck broke on a print, so this one is thicker. `bottom-test-v3` is only the base, for a quick strength check. | PETG, standing up, no supports, 0.16 mm layers, 4 walls, 100% infill, 5 mm brim (none on the bottom test) |
-| `large-bobbin` | A 55 mm thread spool. Print `bobbin-pla-test-v2-no-supports`. `snap-cap-bobbin` copies a spool with snap-shut caps, which would probably crack in PLA. | PLA+, sloped flange on top, no supports, 0.2 mm layers, 4 walls, 40% infill, brim |
-| `small-bobbin` | A small bobbin, 20.2 mm across and 11.7 mm tall. | PLA+, flat, supports under the top flange, 4 walls, 100% infill |
-| `bobbin-clamp` | Clips over the small bobbin. Clamps link to each other. | PETG, flat, no supports, 4 walls, 100% infill |
-| `bobbin-holder-pin` | Joins the small bobbin to a large spool. It comes in light, medium and firm grip; start with medium. `original-pin-copy` is the original shape, which is looser. | PETG, lying flat, no supports, 0.16 mm layers, 4 walls, 100% infill |
-
-The 3MF files in this folder don't carry their settings into Bambu Studio, so enter them by hand.
-
 ## License
 
 These files are free for anyone to use, change, print and sell, with no credit needed. They are released under [CC0 1.0](../../LICENSE).
