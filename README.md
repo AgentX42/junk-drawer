@@ -1,6 +1,6 @@
 # Junk drawer
 
-![A cartoon raccoon pops out of an open drawer, holding up a thread spool and a spool adapter. Caption: "Behold! My stuff"](images/behold-my-stuff.png)
+![Two-panel cartoon. A smug raccoon in a towel cape sweeps an arm across a golden chamber: "Behold!" Then it hoists a thread spool and a spool adapter beside a heap of buttons, keys, tape and other odds and ends, while two cats look on: "My stuff"](images/behold-my-stuff.png)
 
 Every house has a drawer like this one. Mine holds miscellaneous things I've made that are worth more out in the world, free for anyone to use, than sitting on my computer or in a shop.
 
