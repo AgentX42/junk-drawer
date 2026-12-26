@@ -1,10 +1,10 @@
-# Tall-tall spool adapter (beta)
+# Tall spool adapter v1.0
 
-![The adapter on its own, and holding a large spool](images/tall-tall-spool-adapter.png)
+![The adapter on its own, and holding a large spool](images/tall-spool-adapter.png)
 
-`tall-tall-spool-adapter` is a 3D printable adapter that holds a large thread spool steady on a small tabletop bobbin winder. It is a small bobbin with a long, springy pin on top. The spool slides over the pin, you wind it, and then you take it off and use the adapter again.
+`tall-spool-adapter-v.1.0` is a 3D printable adapter that holds a large thread spool steady on a small tabletop bobbin winder. It is a small bobbin with a long, springy pin on top. The spool slides over the pin, you wind it, and then you take it off and use the adapter again.
 
-> **Beta:** this version has not been printed yet. Its grip and spindle fit are unchanged from earlier versions that worked, but its base is new. See [What we tested](#what-we-tested).
+**Testing so far:** the grip and the fit on the spindle worked on earlier prints. The only change since then is a thicker base, and we haven't printed that exact version yet. See [What we tested](#what-we-tested).
 
 ## The problem
 
@@ -76,9 +76,9 @@ We use a Bambu Lab P2S and PETG, which bends without cracking more easily than P
 
 | File | Use it for |
 |---|---|
-| `tall-tall-spool-adapter.stl` | Printing, in any slicer |
-| `tall-tall-spool-adapter.3mf` | Printing in a slicer that reads 3MF. Bambu Studio loads only the shape, so enter the settings above by hand. |
-| `tall-tall-spool-adapter.step` | Changing the design in FreeCAD, Fusion, Onshape, SolidWorks or other CAD programs |
+| `tall-spool-adapter-v.1.0.stl` | Printing, in any slicer |
+| `tall-spool-adapter-v.1.0.3mf` | Printing in a slicer that reads 3MF. Bambu Studio loads only the shape, so enter the settings above by hand. |
+| `tall-spool-adapter-v.1.0.step` | Changing the design in FreeCAD, Fusion, Onshape, SolidWorks or other CAD programs |
 
 If you'd rather print the spool and base as one piece, see the [custom spool](../custom-spool).
 
