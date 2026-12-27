@@ -46,11 +46,11 @@ We wanted to keep using the spools we already had, so the adapter fits inside th
 
 ## Photos
 
-<!-- To add a photo, replace the matching file in the photos folder and keep its name. -->
+<!-- To add a photo, replace the matching file in the images folder and keep its name. -->
 
 | Printed adapter | With a spool | On the winder |
 |---|---|---|
-| ![Printed adapter](photos/1-printed-adapter.jpg) | ![With a spool](photos/2-with-a-spool.jpg) | ![On the winder](photos/3-on-the-winder.jpg) |
+| ![Printed adapter](images/1-printed-adapter.jpg) | ![With a spool](images/2-with-a-spool.jpg) | ![On the winder](images/3-on-the-winder.jpg) |
 
 ## Materials and printer settings
 

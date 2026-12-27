@@ -35,11 +35,11 @@ The winder has a short, thin spindle, and its lever has a finger that steadies a
 
 ## Photos
 
-<!-- To add a photo, replace the matching file in the photos folder and keep its name. -->
+<!-- To add a photo, replace the matching file in the images folder and keep its name. -->
 
 | Printed spool | On the winder | Wound with thread |
 |---|---|---|
-| ![Printed spool](photos/1-printed-spool.jpg) | ![On the winder](photos/2-on-the-winder.jpg) | ![Wound with thread](photos/3-wound-with-thread.jpg) |
+| ![Printed spool](images/1-printed-spool.jpg) | ![On the winder](images/2-on-the-winder.jpg) | ![Wound with thread](images/3-wound-with-thread.jpg) |
 
 ## Materials and printer settings
 
