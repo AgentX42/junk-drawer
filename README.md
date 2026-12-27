@@ -23,4 +23,10 @@ Each folder has its own README with the files, the print settings and the reason
 
 Yes. Use it, change it, print it, share it or sell it. You don't need to ask or give credit. Everything here is released under [CC0 1.0](LICENSE).
 
-It's still a junk drawer, though: things come as they are, with no guarantees. Check that something fits and works for you before relying on it.
+## ⚠ Notice: use at your own risk
+
+I've printed and tested the things in this drawer for my own use, except where an item's README says otherwise. That doesn't mean they'll suit yours. Results vary with your printer, material, settings and equipment.
+
+Everything here is provided "as is", without warranty or guarantee of any kind, express or implied, including any warranty of merchantability, fitness for a particular purpose, or safety.
+
+By using, printing, changing, sharing or selling anything here, you accept all risk and responsibility for doing so. To the fullest extent the law allows, I'm not liable for any injury, damage, loss or other claim that results.
